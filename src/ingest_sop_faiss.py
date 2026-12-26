@@ -60,8 +60,8 @@ def ingest_sop():
     print("Splitting document into chunks...")
 
     splitter = RecursiveCharacterTextSplitter(
-        chunk_size=1000,
-        chunk_overlap=200,
+        chunk_size=150,
+        chunk_overlap=20,
         separators=["\n\n", "\n", ". ", " ", ""]
     )
 
